@@ -24,3 +24,17 @@
 - Our robot features a built-in charging port, eliminating the need to remove the battery for recharging. This approach not only saves a significant amount of time but also reduces the overall effort required.
 
 - We also added grip to the tyres to increase the friction, this helped us to clear the bridge obstacle in 5 seconds , whereas other teams with tyres of dimension 7*4 were unable to clear the bridge obstacle.
+
+
+ ## Motivation for our idea:
+- We were trying to figure out what makes our bot better than others.Then, we realised that the basic pre-written code lets it move only in four directions. This limited its ability to move around freely. So, we decided to create a new code that would let it move in any direction we wanted, thus increasing its flexibility and helps in clearing obstacles quickly.
+- We encountered another challenge; our bot struggled to ascend inclines. To address this issue, we considered equipping the tires with a  better grip to enhance friction, thereby enabling it to climb more effectively.Through a combination of creativity and hard work, we successfully revamped our bot, resulting in a visually appealing and compact design.
+- Initially, charging the bot required us to repeatedly detach and reattach the battery wires to the charger pin, which proved to be a time-consuming task. So, we incorporated an inbuilt charger pin into the bot, simplifying the process to a mere plug-in and plug-out operation.
+
+
+# Resources
+
+- DIY, Build your own bot:
+1. Logics first: We are going to control our bot through an orientation sensor,its like if you orient it towards right then bot moves to right
+
+
