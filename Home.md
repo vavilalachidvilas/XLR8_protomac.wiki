@@ -8,25 +8,35 @@
 **What makes us special :** 
 
 - Exceptional design
-- We developed our own code by implementing innovative concepts
+- We modified the pre-written code by implementing innovative concepts to create a new code that enables the bot to move in 360 degree.(any direction)
 - in-built charging port on the bot
 - Additional grip on the tyres that improves friction
 - Strong & Compact body
 
 
+## OUR MODIFIED CODE :
+
+1. [special code-1.txt](https://github.com/vavilalachidvilas/XLR8_protomac/files/12564812/special.code-1.txt)
+
+2. [speccial code-2.txt](https://github.com/vavilalachidvilas/XLR8_protomac/files/12564808/speccial.code-2.txt)
+
+
+ 
 
 
 **Our journey with XLR8 :**
 
-- ![IMG_6150](https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/86bdf1dc-a643-4d7a-a3c0-22c6a805f1e6)
+
+<img width="500" alt="Screenshot 2023-09-09 at 4 33 35 AM"
+ src= "https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/86bdf1dc-a643-4d7a-a3c0-22c6a805f1e6">
  
 
 
 
 - We were all freshies with no prior experience in any of the areas( mechanical, electrical, and coding). However, we embarked on a learning journey and employed creative problem-solving to develop our own code for the robot, resulting in a bot with an exceptional design.
 
- https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/b61f7781-4ca0-492b-af1b-18bb0ca26230
 
+ https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/b61f7781-4ca0-492b-af1b-18bb0ca26230
 
 - The new code we designed has empowered our robot to maneuver in a curved trajectory, allowing it to move in various directions within a 360-degree range. This capability sets our robot apart from others, which can typically only move in four predefined directions.The below video shows our bot moving in north west and north east directions
 
@@ -55,7 +65,6 @@ https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/d8753458-3a0
 
 # Resources
 
-- DIY, Build your own bot:
 
 ## 1. Logics first :
 We intend to control our bot using an orientation sensor. Essentially, when we orient the sensor in a particular direction, the bot will respond accordingly and move in that particular direction, such as if we tilt to left side, then bot moves towards left. To achieve this, we need to extract data from the orientation sensor, the MPU6050, and employ it to control the bot. Here's the method to do it :
@@ -85,7 +94,7 @@ In essence, when a wire connects points A and B within a circuit, instead of usi
 
 
 
-## 2. How to design our Chassis: 
+## 2. How to design Chassis: 
  First we need to understand how are wheels and motors connected to chassis. The answer is : they are connected through L-clamps, we fit L clamps to chassis by drilling holes, and then fit motors and wheels to L-clamps. So first decide about the dimensions of you chassis and then decide about where to drill the holes for L-clamps (use exact dimensions), and how much should the size of hole be (be careful to keep the hole size exactly same as screw size, else the fitting wont be perfect)
  
 To begin, first lets understand how the motors are affixed to the chassis. Here's the solution: they are linked through L-clamps. We attach these L-clamps to the chassis by drilling holes, and then secure the motors onto these L-clamps.
@@ -120,10 +129,6 @@ https://erc-23-24.notion.site/Circuit-diagrams-0464d1d87670471dbde9439c579e046e
 [Video of our bot finishing the last football obstacle](https://youtube.com/shorts/t3VmcVEQD7o?feature=shared)
 
 [Video of our XLR8 bot](https://youtube.com/shorts/8pjuXT1Jol8?feature=shared)
-
-
-<img width="400" alt="IMG_6090"
- src= "https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/0c564f42-9d54-42e9-b1a4-19a93ecfa04d">
 
 
 
