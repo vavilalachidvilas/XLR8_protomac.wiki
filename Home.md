@@ -1,5 +1,5 @@
 # Welcome to the XLR8_protomac webpage!
-<img width="509" alt="Screenshot 2023-09-08 at 5 21 40 PM" src="https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/546c2fae-647c-4150-90fc-1ddfdd81348f">
+<img width="500" alt="Screenshot 2023-09-08 at 5 21 40 PM" src="https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/546c2fae-647c-4150-90fc-1ddfdd81348f">
 
 ## This website is a brief overview of our XLR8 journey, and it also contains numerous resources that can assist you in creating your own bot.
  
@@ -19,17 +19,32 @@
 **Our journey with XLR8 :**
 
 - ![IMG_6150](https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/86bdf1dc-a643-4d7a-a3c0-22c6a805f1e6)
-- 
-![IMG_6711](https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/9e9f0ba3-4bdc-4801-8bb3-25154b97f1dc)
+ 
+
 
 
 - We were all freshies with no prior experience in any of the areas( mechanical, electrical, and coding). However, we embarked on a learning journey and employed creative problem-solving to develop our own code for the robot, resulting in a bot with an exceptional design.
 
-- The new code we designed has empowered our robot to maneuver in a curved trajectory, allowing it to move in various directions within a 360-degree range. This capability sets our robot apart from others, which can typically only move in four predefined directions.
+ https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/b61f7781-4ca0-492b-af1b-18bb0ca26230
+
+
+- The new code we designed has empowered our robot to maneuver in a curved trajectory, allowing it to move in various directions within a 360-degree range. This capability sets our robot apart from others, which can typically only move in four predefined directions.The below video shows our bot moving in north west and north east directions
+
+https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/1a3f1a40-1d7a-489d-b105-1a959eba6eb9
 
 - Our robot features a built-in charging port, eliminating the need to remove the battery for recharging. This approach not only saves a significant amount of time but also reduces the overall effort required.
 
+
+<img width="400" alt="IMG_6711"
+ src= "https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/0721a100-7ced-48bc-8dee-77395a36c341"> 
+
+
 - We also added grip to the tyres to increase the friction, this helped us to clear the bridge obstacle in 5 seconds , whereas other teams with tyres of dimension 7*4 were unable to clear the bridge obstacle.
+
+
+
+https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/d8753458-3a0f-42c3-a108-120e92b446c4
+
 
 
  ## Motivation for our idea:
@@ -60,18 +75,22 @@ In essence, when a wire connects points A and B within a circuit, instead of usi
 
 
 
-- <img width="453" alt="Screenshot 2023-09-09 at 4 33 35 AM" src="https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/49ccc292-6ed4-4fe2-a329-ad4b9afed4f3">
+- <img width="350" alt="Screenshot 2023-09-09 at 4 33 35 AM" src="https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/49ccc292-6ed4-4fe2-a329-ad4b9afed4f3">
 
 
 
-- <img width="360" alt="Screenshot 2023-09-09 at 4 34 24 AM" src="https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/5289a8ff-8241-443d-ad87-f98d9afb9e3e">
+- <img width="350" alt="Screenshot 2023-09-09 at 4 34 24 AM" src="https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/5289a8ff-8241-443d-ad87-f98d9afb9e3e">
 
-- <img width="502" alt="Screenshot 2023-09-09 at 4 41 33 AM" src="https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/4a64184d-bc32-44bb-8556-ce1fd271e6ff">
+- <img width="350" alt="Screenshot 2023-09-09 at 4 41 33 AM" src="https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/4a64184d-bc32-44bb-8556-ce1fd271e6ff">
 
 
 
 ## 2. How to design our Chassis: 
  First we need to understand how are wheels and motors connected to chassis. The answer is : they are connected through L-clamps, we fit L clamps to chassis by drilling holes, and then fit motors and wheels to L-clamps. So first decide about the dimensions of you chassis and then decide about where to drill the holes for L-clamps (use exact dimensions), and how much should the size of hole be (be careful to keep the hole size exactly same as screw size, else the fitting wont be perfect)
+ 
+To begin, first lets understand how the motors are affixed to the chassis. Here's the solution: they are linked through L-clamps. We attach these L-clamps to the chassis by drilling holes, and then secure the motors onto these L-clamps.
+
+Therefore, the initial step involves determining the dimensions of your chassis. Subsequently, you must decide precisely where to position the holes for the L-clamps, adhering to the exact dimensions. Equally important is ensuring that the size of the holes matches the size of the screws precisely, as any deviation may result in imperfect fitting.
 
 ## 3. Electrical connections:
 
@@ -79,12 +98,33 @@ In essence, when a wire connects points A and B within a circuit, instead of usi
 
 https://erc-23-24.notion.site/Circuit-diagrams-0464d1d87670471dbde9439c579e046e
 
-- One extra thing I want to add is regarding power supply. During the making of our bot I had a doubt of how to give power supply to ESP32 and how to give power supply to MPU6050. The answer is: ESP32 gets power from motor driver, motor driver gets power from battery. ESP32 has two pins , VIN and GND. connect the GND of ESP32 to GND of motor driver(to do this take a female to female connector and cut it on one side, now use this) and in similar way connect VIN of ESP32 to 5V supply outlet of motor driver. The positive terminal of battery should be connected to 12V port of motor driver, and negative terminal of battery should be connected to GND of motor driver.
+
+- During the construction of our bot, I had a doubt about how to provide power supply to the ESP32 and the MPU6050. Here's the solution:
+1.The ESP32 receives its power from the motor driver, which, in turn, is powered by the battery.
+2.The ESP32 features two pins, VIN and GND. To establish the connection, link the GND of the ESP32 to the GND of the motor driver. You can achieve this by using a female-to-female connector, cutting it on one end, and employing it accordingly.
+3.Similarly, connect the VIN of the ESP32 to the 5V supply outlet of the motor driver.
+4.The positive terminal of the battery should be connected to the 12V port of the motor driver, while the negative terminal of the battery should be linked to the GND of the motor driver.
 
 - MPU6050 gets power from ESP01, and ESP01 gets power from a 3.7V battery. Connect the positive terminal of 3.7V battery to VCC of ESP01, and negative terminal to GND of ESP01 using soldering. Now perform all the remaining connections as shown in above link and it will all be done. 
 
 - If you have issue with soldering , then instead use breadboard for preparing controller.
 
-Team photos and videos:
+## Team photos and videos:
+
+<img width="400" alt="IMG_6090"
+ src= "https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/0c564f42-9d54-42e9-b1a4-19a93ecfa04d">
+
+<img width="400" alt="IMG_6028"
+ src= "https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/2b355d23-eb5e-48ca-aef6-4b824624ce3b">
+
+[Video of our bot finishing the last football obstacle](https://youtube.com/shorts/t3VmcVEQD7o?feature=shared)
+
+[Video of our XLR8 bot](https://youtube.com/shorts/8pjuXT1Jol8?feature=shared)
+
+
+<img width="400" alt="IMG_6090"
+ src= "https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/0c564f42-9d54-42e9-b1a4-19a93ecfa04d">
+
+
 
 
