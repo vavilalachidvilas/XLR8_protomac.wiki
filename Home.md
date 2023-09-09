@@ -11,11 +11,17 @@
 - We developed our own code by implementing innovative concepts
 - in-built charging port on the bot
 - Additional grip on the tyres that improves friction
+- Strong & Compact body
 
 
 
 
 **Our journey with XLR8 :**
+
+- ![IMG_6150](https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/86bdf1dc-a643-4d7a-a3c0-22c6a805f1e6)
+- 
+![IMG_6711](https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/9e9f0ba3-4bdc-4801-8bb3-25154b97f1dc)
+
 
 - We were all freshies with no prior experience in any of the areas( mechanical, electrical, and coding). However, we embarked on a learning journey and employed creative problem-solving to develop our own code for the robot, resulting in a bot with an exceptional design.
 
@@ -35,9 +41,50 @@
 # Resources
 
 - DIY, Build your own bot:
-1. Logics first: We are going to control our bot through an orientation sensor,its like if you orient it towards right then bot moves to right, if you orient it forward then bot moves forward. So , we need to take data from orientation sensor and use it to somehow control the bot. The method is: Data goes from MPU6050 (the orientation sensor) to ESP01(its like a micro computer), now ESP01 uses Wifi to transmit the data to ESP32 which is present on the bot(whereas ESP01 is present on the controller). ESP32 is also a micro computer . ESP32 will then analyse the data and give the final output to motor driver L298N. Motor driver will pass on that information to the motors and thus our bot will move in our required direction.
-What is a motor driver: The general motors that we use have only one fixed rotation speed, then how do we make them go at different speeds so that our bot can go in different directions? This is where we use Differential drive mechanism and H-bridge.A H-bridge basically inverts the power supply to motor , so motor starts rotating in opposite direction. Then how to control speed of motor: We need to repeatedly turn on and turn off motor at specific time intervals , so that at an average the speed gets changed. (Max speed)*(effective time)/total time = effective speed. All these information of how much should the time breaks be, and which direction should a particular motor run is given by motor driver to the motor, and for motor driver the information comes from ESP32, for ESP32 information came from ESP01 which is present on controller, and ESP01 got its information from MPU6050 . This is the whole chunk.
 
-What is soldering : Lets take an example, If you want to transfer data from MPU6050 to ESP01, then you need to connect them through wires, but we have to use a lot of wires, complexity increases, and it gets confused, thats why instead of wires, we use solder. If a wire joins points A and B in some circuit, then instaed of using wires we can use Solder to connect points A and B, so soldering is basically a replacement of wires to make t look compact. You can compare our initial controller (used wires) with final controller(used soldering)
+## 1. Logics first :
+We intend to control our bot using an orientation sensor. Essentially, when we orient the sensor in a particular direction, the bot will respond accordingly and move in that particular direction, such as if we tilt to left side, then bot moves towards left. To achieve this, we need to extract data from the orientation sensor, the MPU6050, and employ it to control the bot. Here's the method to do it :
+
+- Data initially originates from the MPU6050 (our orientation sensor).
+- This data is then transmitted to the ESP01, which is also present on the controller along with MPU6050. ESP01 is a microcomputer. 
+- The ESP01 utilises Wi-Fi to send this data to the ESP32, located on the bot (whereas the ESP01 is situated on the controller).
+- The ESP32, also a microcomputer, analyses the data and generates the final output.
+- The motor driver, L298N, receives this output from the ESP32.
+- The motor driver then conveys this information to the motors, enabling the bot to move in the desired direction.
+- Now, you may wonder about the role of a motor driver. In the context of our project, standard motors operate at a fixed rotation speed.      To enable the bot to move in various directions at different speeds, we employ a differential drive mechanism and an H-bridge. The H-bridge essentially reverses the power supply to the motor, causing it to rotate in the opposite direction.To control the motor speed, we must repeatedly turn the motor on and off at specific time intervals. This action, on average, alters the speed. We calculate the effective speed using the formula: (Maximum speed) * (Effective time) / (Total time).(where effective time is the time for which a motor is on).All the crucial information concerning what is the effective time intervals that a particular motor should run for so that it gets its desired speed and also information regarding direction of rotation of motor comes from the motor driver.
+
+- What is soldering : Let's take an example: Suppose you want to transfer data from the MPU6050 to the ESP01. Traditionally, this would involve connecting them through wires, which can become quite intricate and confusing due to a lot of wires. So instead of using wires to connect them , we use solder to connect them.
+
+In essence, when a wire connects points A and B within a circuit, instead of using physical wires, we use solder to establish this connection. Soldering serves as a more efficient and compact alternative to wiring.  See the below images ,you can compare our initial controller (wired connections) with final controller(used soldering instead of wires).
+
+
+
+
+- <img width="453" alt="Screenshot 2023-09-09 at 4 33 35 AM" src="https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/49ccc292-6ed4-4fe2-a329-ad4b9afed4f3">
+
+
+
+- <img width="360" alt="Screenshot 2023-09-09 at 4 34 24 AM" src="https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/5289a8ff-8241-443d-ad87-f98d9afb9e3e">
+
+- <img width="502" alt="Screenshot 2023-09-09 at 4 41 33 AM" src="https://github.com/vavilalachidvilas/XLR8_protomac/assets/136698583/4a64184d-bc32-44bb-8556-ce1fd271e6ff">
+
+
+
+## 2. How to design our Chassis: 
+ First we need to understand how are wheels and motors connected to chassis. The answer is : they are connected through L-clamps, we fit L clamps to chassis by drilling holes, and then fit motors and wheels to L-clamps. So first decide about the dimensions of you chassis and then decide about where to drill the holes for L-clamps (use exact dimensions), and how much should the size of hole be (be careful to keep the hole size exactly same as screw size, else the fitting wont be perfect)
+
+## 3. Electrical connections:
+
+- Just refer to the below webpage to understand how to connect the MPU6050 to ESP01 (through soldering) and also to understand how to connect ESP32 to L298N(motor driver) through wires(soldering not required) .
+
+https://erc-23-24.notion.site/Circuit-diagrams-0464d1d87670471dbde9439c579e046e
+
+- One extra thing I want to add is regarding power supply. During the making of our bot I had a doubt of how to give power supply to ESP32 and how to give power supply to MPU6050. The answer is: ESP32 gets power from motor driver, motor driver gets power from battery. ESP32 has two pins , VIN and GND. connect the GND of ESP32 to GND of motor driver(to do this take a female to female connector and cut it on one side, now use this) and in similar way connect VIN of ESP32 to 5V supply outlet of motor driver. The positive terminal of battery should be connected to 12V port of motor driver, and negative terminal of battery should be connected to GND of motor driver.
+
+- MPU6050 gets power from ESP01, and ESP01 gets power from a 3.7V battery. Connect the positive terminal of 3.7V battery to VCC of ESP01, and negative terminal to GND of ESP01 using soldering. Now perform all the remaining connections as shown in above link and it will all be done. 
+
+- If you have issue with soldering , then instead use breadboard for preparing controller.
+
+Team photos and videos:
 
 
